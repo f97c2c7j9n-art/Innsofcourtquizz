@@ -1,0 +1,157 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;title&gt;Inns of Court Sorting Hat Quiz&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: linear-gradient(135deg, #f0e5d8, #cfd8dc);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>min-height: 100vh;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.quiz-container {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: #fff;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 30px 40px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 8px 25px rgba(0,0,0,0.15);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>max-width: 700px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: background 0.5s ease;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>h1 {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 25px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 28px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #333;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.question h2 {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.options button {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: block;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 2px solid transparent;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: #f9f9f9;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: all 0.3s ease;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 16px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.options button:hover {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transform: scale(1.03);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: #e0e0e0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.result {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 22px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-top: 25px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #fff;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>animation: fadeIn 1s ease-in-out;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>@keyframes fadeIn {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>from { opacity: 0; transform: translateY(20px); }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>to { opacity: 1; transform: translateY(0); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="quiz-container" id="quiz-container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1&gt;Inns of Court Sorting Hat Quiz&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="quiz"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="result" class="result" style="display: none;"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const quizData = [</p>
+<p class="p1"><span class="Apple-converted-space">      </span>{ q: "When preparing for a big case, you…", opts: { A: "Double-check all details and anticipate every counterargument.", B: "Strategize a clever approach and use wit to persuade.", C: "Focus on tradition and precedent to guide your decisions.", D: "Work collaboratively with peers to get multiple perspectives." } },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>{ q: "Your ideal mentor would be…", opts: { A: "A brilliant thinker known for innovation and problem-solving.", B: "Someone witty, eloquent, and sharp-tongued, who inspires you.", C: "A respected, traditionalist figure with vast experience.", D: "A supportive colleague who encourages teamwork and growth." } },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>{ q: "Which of these qualities do you value most?", opts: { A: "Creativity and originality.", B: "Charisma and persuasion.", C: "Wisdom and tradition.", D: "Camaraderie and fairness." } },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>{ q: "Your favorite type of law would be…", opts: { A: "Intellectual property, tech, or new legal territories.", B: "Advocacy, public speaking, and debate-heavy law.", C: "Historical, constitutional, or formal law.", D: "Collaborative areas like family law or mediation." } },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>{ q: "On a night off, you prefer…", opts: { A: "Writing, research, or learning something new.", B: "Attending a lively debate or dinner party.", C: "Enjoying a quiet evening steeped in history and tradition.", D: "Hosting friends and enjoying group activities." } },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>{ q: "Pick a symbol that resonates with you:", opts: { A: "A quill and parchment – innovation through intellect.", B: "A torch – leading with charisma and influence.", C: "A lion – strength and tradition.", D: "A circle of joined hands – community and unity." } },</p>
+<p class="p1"><span class="Apple-converted-space">    </span>];</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>const quizContainer = document.getElementById('quiz');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const resultContainer = document.getElementById('result');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const outerContainer = document.getElementById('quiz-container');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let currentQ = 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const scores = { A: 0, B: 0, C: 0, D: 0 };</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>const colors = {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>A: '#4a90e2', // Gray's Inn - Blue</p>
+<p class="p1"><span class="Apple-converted-space">      </span>B: '#f5a623', // Lincoln's Inn - Orange</p>
+<p class="p1"><span class="Apple-converted-space">      </span>C: '#7ed321', // Inner Temple - Green</p>
+<p class="p1"><span class="Apple-converted-space">      </span>D: '#bd10e0'<span class="Apple-converted-space">  </span>// Middle Temple - Purple</p>
+<p class="p1"><span class="Apple-converted-space">    </span>};</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function showQuestion() {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const q = quizData[currentQ];</p>
+<p class="p1"><span class="Apple-converted-space">      </span>let html = `&lt;div class="question"&gt;&lt;h2&gt;${q.q}&lt;/h2&gt;&lt;div class="options"&gt;`;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>for (let key in q.opts) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>html += `&lt;button onclick="selectOption('${key}')"&gt;${q.opts[key]}&lt;/button&gt;`;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>html += `&lt;/div&gt;&lt;/div&gt;`;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>quizContainer.innerHTML = html;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function selectOption(choice) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>scores[choice]++;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>currentQ++;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (currentQ &lt; quizData.length) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>showQuestion();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>showResult();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function showResult() {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>let maxScore = 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>let inn = '';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>for (let key in scores) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (scores[key] &gt; maxScore) { maxScore = scores[key]; inn = key; }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>let innName, description;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>switch(inn){</p>
+<p class="p1"><span class="Apple-converted-space">        </span>case 'A': innName="Gray's Inn"; description="Innovative, intellectual, and curious. You love exploring new ideas and value sharp thinking."; break;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>case 'B': innName="Lincoln's Inn"; description="Witty, persuasive, and socially skilled. You thrive in debate and enjoy the spotlight."; break;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>case 'C': innName="Inner Temple"; description="Respectful of tradition, wise, and steadfast. You value the history of the law and guidance of experience."; break;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>case 'D': innName="Middle Temple"; description="Cooperative, fair-minded, and community-oriented. You shine when working with others and seek harmony."; break;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>quizContainer.style.display='none';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>resultContainer.style.display='block';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>resultContainer.style.background = colors[inn];</p>
+<p class="p1"><span class="Apple-converted-space">      </span>outerContainer.style.background = colors[inn] + '33'; // subtle page tint</p>
+<p class="p1"><span class="Apple-converted-space">      </span>resultContainer.innerHTML = `&lt;strong&gt;You belong to ${innName}!&lt;/strong&gt;&lt;br&gt;${description}`;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>showQuestion();</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
